@@ -1,6 +1,4 @@
-Welcome to the cookiecutter-for-binary wiki!
-
-Why do this repo?
+## Why do this repo?
 
 The impetus is to create a cookiecutter that's usable as a python binary using a tool like `PyInstaller`.
 
@@ -24,4 +22,6 @@ def _get_version() -> str:
 
 The use of `Path` will break when in a binary.
 
-## 
+## Pull Request at cookiecutter/cookiecutter to fix this
+
+https://github.com/cookiecutter/cookiecutter/pull/2071
